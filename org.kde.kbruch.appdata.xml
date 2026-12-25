@@ -47,6 +47,10 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="sa">कब्रुच्</name>
   <name xml:lang="sk">KBruch</name>
   <name xml:lang="sl">KBruch</name>
+  <name xml:lang="sr">К‑разломак</name>
+  <name xml:lang="sr-Latn">K‑razlomak</name>
+  <name xml:lang="sr-ijekavian">К‑разломак</name>
+  <name xml:lang="sr-ijekavianlatin">K‑razlomak</name>
   <name xml:lang="sv">Kbruch</name>
   <name xml:lang="tr">KBruch</name>
   <name xml:lang="uk">KBruch</name>
@@ -87,6 +91,10 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="sa">व्यायामः अंशाः</summary>
   <summary xml:lang="sk">Cvičenie zlomkov</summary>
   <summary xml:lang="sl">Vaje z ulomki</summary>
+  <summary xml:lang="sr">Вежбајте задатке са разломцима</summary>
+  <summary xml:lang="sr-Latn">Vežbajte zadatke sa razlomcima</summary>
+  <summary xml:lang="sr-ijekavian">Вјежбајте задатке са разломцима</summary>
+  <summary xml:lang="sr-ijekavianlatin">Vježbajte zadatke sa razlomcima</summary>
   <summary xml:lang="sv">Övningar med bråk</summary>
   <summary xml:lang="tr">Kesir Alıştırmaları Yap</summary>
   <summary xml:lang="ug">كەسىر سان مەشقى</summary>
@@ -126,6 +134,10 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="sa">KBruch इति अंशैः प्रतिशतैः च गणनायाः अभ्यासार्थं लघुः कार्यक्रमः अस्ति । अस्य कृते भिन्नाः अभ्यासाः प्रदत्ताः सन्ति तथा च भवान् भिन्नैः सह अभ्यासं कर्तुं शिक्षणविधिं उपयोक्तुं शक्नोति । कार्यक्रमः उपयोक्तुः निवेशं परीक्ष्य प्रतिक्रियां ददाति ।</p>
     <p xml:lang="sk">KBruch je malý program na výuku počítania so zlomkami a percentami. Sú tu rôzne cvičenia na tento účel a môžete použiť režim učenia na precvičovanie zlomkov. Program kontroluje vstup používateľa a reaguje naň.</p>
     <p xml:lang="sl">KBruch je majhen program za vadbo ulomkov in odstotkov. Ponuja različne vaje, lahko pa uporabite tudi učni način. Program preveri uporabnikov vnos ter poda odziv.</p>
+    <p xml:lang="sr">К‑разломак је мали програм за вежбање рачунања са разломцима и процентима. За то су припремљене разне вежбе, а рад са разломцима можете увежбавати и у режиму учења. Програм проверава корисников унос и даје повратне информације.</p>
+    <p xml:lang="sr-Latn">K‑razlomak je mali program za vežbanje računanja sa razlomcima i procentima. Za to su pripremljene razne vežbe, a rad sa razlomcima možete uvežbavati i u režimu učenja. Program proverava korisnikov unos i daje povratne informacije.</p>
+    <p xml:lang="sr-ijekavian">К‑разломак је мали програм за вјежбање рачунања са разломцима и процентима. За то су припремљене разне вјежбе, а рад са разломцима можете увјежбавати и у режиму учења. Програм провјерава корисников унос и даје повратне информације.</p>
+    <p xml:lang="sr-ijekavianlatin">K‑razlomak je mali program za vježbanje računanja sa razlomcima i procentima. Za to su pripremljene razne vježbe, a rad sa razlomcima možete uvježbavati i u režimu učenja. Program provjerava korisnikov unos i daje povratne informacije.</p>
     <p xml:lang="sv">Kbruch är ett litet program för att öva räkning med bråk och procent. Olika övningar tillhandahålls för detta syfte, och du kan använda inlärningsläget för att öva dig på bråk. Programmet kontrollerar användarens indata och ger återmatning.</p>
     <p xml:lang="tr">KBruch kesir ve ondalık sayılarla alıştırma yapabileceğiniz küçük bir programdır. Bu amaçla çeşitli alıştırmalar sunulmuştur. Program kullanıcı girdisini alır ve geri dönüşler yapar.</p>
     <p xml:lang="uk">KBruch; — це невеличка програма, яку призначено для вдосконалення навичок з обчислень з дробами і відсотками. З цією метою у ній використано різні вправи. Програма перевіряє введену користувачем інформацію і повідомляє про результат.</p>
@@ -167,6 +179,10 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="sa">गुणाः:</p>
     <p xml:lang="sk">Funkcie:</p>
     <p xml:lang="sl">Zmožnosti:</p>
+    <p xml:lang="sr">Могућности:</p>
+    <p xml:lang="sr-Latn">Mogućnosti:</p>
+    <p xml:lang="sr-ijekavian">Могућности:</p>
+    <p xml:lang="sr-ijekavianlatin">Mogućnosti:</p>
     <p xml:lang="sv">Funktioner:</p>
     <p xml:lang="tr">Özellikleri:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
@@ -207,6 +223,10 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="sa">अंकगणितीयव्यायाम - अस्मिन् अभ्यासे भवद्भिः दत्तं अंशकार्यं समाधातव्यम् । भवद्भिः गणकं हरं च प्रविष्टव्यम् । एषः मुख्यः अभ्यासः ।</li>
       <li xml:lang="sk">Aritmetické cvičenie - v tomto cvičení musíte vyriešiť danú úlohu so zlomkami. Musíte zadať čitateľa a menovateľa. Toto je hlavné cvičenie.</li>
       <li xml:lang="sl">Računstvo -  v tej vaji morate rešiti nalogo z ulomki. Vnesti morate števec in imenovalec. To je glavna vaja.</li>
+      <li xml:lang="sr">Аритметика — у овој вежби треба да решите дати задатак са разломцима. Морате унети бројилац и именилац. Ово је главна вежба.</li>
+      <li xml:lang="sr-Latn">Aritmetika — u ovoj vežbi treba da rešite dati zadatak sa razlomcima. Morate uneti brojilac i imenilac. Ovo je glavna vežba.</li>
+      <li xml:lang="sr-ijekavian">Аритметика — у овој вјежби треба да ријешите дати задатак са разломцима. Морате унијети бројилац и именилац. Ово је главна вјежба.</li>
+      <li xml:lang="sr-ijekavianlatin">Aritmetika — u ovoj vježbi treba da riješite dati zadatak sa razlomcima. Morate unijeti brojilac i imenilac. Ovo je glavna vježba.</li>
       <li xml:lang="sv">Aritmetikövning: I den här övningen måste du lösa en given uppgift med bråk. Du måste skriva in täljare och nämnare. Detta är den huvudsakliga övningen.</li>
       <li xml:lang="tr">Aritmetik alıştırma — bu alıştırmada verilen bir kesir görevini çözmeniz gerekir. Payı ve paydayı girmeniz gerekir. Bu ana alıştırmadır.</li>
       <li xml:lang="uk">Вправа з арифметики — у цій вправі вам потрібно буде розв’язати завдання з дробів. Вам слід буде ввести чисельник і знаменник відповіді. Це головна вправа програми.</li>
@@ -244,6 +264,10 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="sa">तुलना-अभ्यासः - अस्मिन् अभ्यासे भवद्भिः २ दत्त-अंशानां आकारस्य तुलना कर्तव्या, &gt;, &lt; वा =।</li>
       <li xml:lang="sk">Porovnávacie cvičenie - v tomto cvičení musíte porovnať veľkosť 2 daných zlomkov, pomocou symbolov &gt;, &lt; alebo =.</li>
       <li xml:lang="sl">Primerjava - v tej vaji morate primerjati velikost dveh ulomkov z uporabo znakov &gt;, &lt; ali =.</li>
+      <li xml:lang="sr">Поређење — у овој вежби треба да упоредите 2 дата разломка, помоћу знака &gt;, &lt; или =.</li>
+      <li xml:lang="sr-Latn">Poređenje — u ovoj vežbi treba da uporedite 2 data razlomka, pomoću znaka &gt;, &lt; ili =.</li>
+      <li xml:lang="sr-ijekavian">Поређење — у овој вјежби треба да упоредите 2 дата разломка, помоћу знака &gt;, &lt; или =.</li>
+      <li xml:lang="sr-ijekavianlatin">Poređenje — u ovoj vježbi treba da uporedite 2 data razlomka, pomoću znaka &gt;, &lt; ili =.</li>
       <li xml:lang="sv">Jämförelseövning: I den här övningen måste du jämföra storleken på två givna bråk, med symbolerna &gt;, &lt; eller =.</li>
       <li xml:lang="tr">Karşılaştırma alıştırması — bu alıştırmada verilen 2 kesrin boyutlarını &gt;, &lt; veya = ifadeleriyle karşılaştırırsınız.</li>
       <li xml:lang="uk">Порівняння — у цій вправі вам потрібно буде порівняти величини 2 заданих дробів за допомогою символів &gt;, &lt; або =.</li>
@@ -282,6 +306,10 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="sa">रूपान्तरण-अभ्यासः - अस्मिन् अभ्यासे भवन्तः दत्तां संख्यां भिन्नरूपेण परिवर्तयितुं अर्हन्ति ।</li>
       <li xml:lang="sk">Prevodové cvičenie - v tomto cvičení musíte previesť dané číslo na zlomok.</li>
       <li xml:lang="sl">Pretvorba - v tej vaji morate dano število pretvoriti v ulomek.</li>
+      <li xml:lang="sr">Претварање — у овој вежби треба да претворите дати број у разломак.</li>
+      <li xml:lang="sr-Latn">Pretvaranje — u ovoj vežbi treba da pretvorite dati broj u razlomak.</li>
+      <li xml:lang="sr-ijekavian">Претварање — у овој вјежби треба да претворите дати број у разломак.</li>
+      <li xml:lang="sr-ijekavianlatin">Pretvaranje — u ovoj vježbi treba da pretvorite dati broj u razlomak.</li>
       <li xml:lang="sv">Konverteringsövning: I den här övningen måste du konvertera ett givet tal till ett bråk.</li>
       <li xml:lang="tr">Dönüşüm alıştırması — bu alıştırmada verilen bir sayıyı kesre dönüştürmeniz gerekir.</li>
       <li xml:lang="uk">Перетворення — у цій вправі вам слід буде перетворити задане число на дріб.</li>
@@ -320,6 +348,10 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="sa">गुणनखण्डीकरण-अभ्यासः - अस्मिन् अभ्यासे भवद्भिः दत्तां संख्यां तस्याः अभाज्यगुणकेषु गुणनखण्डीकरणं कर्तव्यम् ।</li>
       <li xml:lang="sk">Rozkladové cvičenie - v tomto cvičení musíte rozložiť dané číslo na prvočíselné činitele.</li>
       <li xml:lang="sl">Razstavljanje - v tej vaji morate razstaviti dano število v prafaktorje.</li>
+      <li xml:lang="sr">Факторизација — у овој вежби треба да раставите дати број на просте факторе.</li>
+      <li xml:lang="sr-Latn">Faktorizacija — u ovoj vežbi treba da rastavite dati broj na proste faktore.</li>
+      <li xml:lang="sr-ijekavian">Факторизација — у овој вјежби треба да раставите дати број на просте факторе.</li>
+      <li xml:lang="sr-ijekavianlatin">Faktorizacija — u ovoj vježbi treba da rastavite dati broj na proste faktore.</li>
       <li xml:lang="sv">Faktoriseringsövning: I den här övningen måste du faktorisera ett givet tal i dess primtalsfaktorer.</li>
       <li xml:lang="tr">Çarpanlara ayırma alıştırması — bu alıştırmada verilen bir sayıyı asal çarpanlarına ayırmanız gerekir.</li>
       <li xml:lang="uk">Розкладання на множники — у цій вправі вам слід буде розкласти задане число на його елементарні множники.</li>
@@ -358,6 +390,10 @@ SPDX-License-Identifier: CC0-1.0
       <li xml:lang="sa">प्रतिशतव्यायाम - अस्मिन् अभ्यासे भवद्भिः प्रतिशतगणना कर्तव्या ।</li>
       <li xml:lang="sk">Percentové cvičenie - v tomto cvičení musíte vypočítať percentá.</li>
       <li xml:lang="sl">Odstotki - v tej vaji morate izračunati odstotke.</li>
+      <li xml:lang="sr">Проценти — у овој вежби треба да рачунате проценте.</li>
+      <li xml:lang="sr-Latn">Procenti — u ovoj vežbi treba da računate procente.</li>
+      <li xml:lang="sr-ijekavian">Проценти — у овој вјежби треба да рачунате проценте.</li>
+      <li xml:lang="sr-ijekavianlatin">Procenti — u ovoj vježbi treba da računate procente.</li>
       <li xml:lang="sv">Procentövning: I den här övningen måste du beräkna procent.</li>
       <li xml:lang="tr">Yüzde alıştırması — bu alıştırmada yüzde hesaplamanız gerekir.</li>
       <li xml:lang="uk">Вправа з відсотками — у цій вправі вам потрібно буде виконати обчислення, пов’язані з відсотками.</li>
@@ -407,6 +443,10 @@ SPDX-License-Identifier: CC0-1.0
       <caption xml:lang="sa">KBruch इत्यनेन भिन्नानां व्यायामः</caption>
       <caption xml:lang="sk">Cvičenie zlomkov</caption>
       <caption xml:lang="sl">Vaje z ulomki s KBruch</caption>
+      <caption xml:lang="sr">Вежбање разломака у К‑разломку</caption>
+      <caption xml:lang="sr-Latn">Vežbanje razlomaka u K‑razlomku</caption>
+      <caption xml:lang="sr-ijekavian">Вјежбање разломака у К‑разломку</caption>
+      <caption xml:lang="sr-ijekavianlatin">Vježbanje razlomaka u K‑razlomku</caption>
       <caption xml:lang="sv">Bråkövning med Kbruch</caption>
       <caption xml:lang="tr">KBruch ile kesir alıştırmaları yap</caption>
       <caption xml:lang="uk">Вправи з дробами у KBruch</caption>
