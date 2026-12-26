@@ -9,13 +9,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2009, 2024.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2009, 2010, 2011.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kbruch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-10-02 09:42+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -81,7 +82,7 @@ msgstr ">"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click on this button to select the 'greater than' sign."
-msgstr "Klikšķiniet, lai izvēlētos „lielāks nekā“ zīmi."
+msgstr "Noklikšķiniet uz šīs pogas, lai izvēlētos zīmi „lielāks nekā“."
 
 #: ExerciseCompare.cpp:93
 #, kde-format
@@ -92,7 +93,7 @@ msgstr "<"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click on this button to select the 'less than' sign."
-msgstr "Klikšķiniet, lai izvēlētos „mazāks nekā“ zīmi."
+msgstr "Noklikšķiniet uz šīs pogas, lai izvēlētos zīmi „mazāks nekā“."
 
 #: ExerciseCompare.cpp:102
 #, kde-format
@@ -103,7 +104,7 @@ msgstr "="
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click on this button to select the 'equals' sign."
-msgstr "Klikšķiniet, lai izvēlētos „vienāds ar“ zīmi."
+msgstr "Noklikšķiniet uz šīs pogas, lai izvēlētos zīmi „vienāds ar“."
 
 #: ExerciseCompare.cpp:118 ExerciseCompare.cpp:280 ExerciseConvert.cpp:135
 #: ExerciseFactorize.cpp:161 ExerciseMixedNumbers.cpp:158
@@ -342,29 +343,30 @@ msgid ""
 "repeats several times. Click the 'Backspace' button to remove the last "
 "entered prime factor."
 msgstr ""
-"Šajā uzdevumā jums dotais skaitlis jāsadala pirmreizinātājos. Varat "
-"pievienot pirmreizinātājus, nospiežot uz atbilstošajām pogām. Izvēlētie "
-"reizinātāji parādīsies ievada laukā. Neaizmirstiet ievadīt visus "
-"reizinātājus — pat ja tie atkārtojas. Nospiediet „Backspace“ (dzēšanas) "
-"pogu, lai dzēstu pēdējo ievadīto pirmreizinātāju."
+"Šajā uzdevumā jums dotais skaitlis jāsadala pirmreizinātājos. Jāievada visi "
+"skaitļa pirmreizinātāji. Pirmreizinātāju var pievienot, noklikšķinot uz "
+"atbilstošās pogas. Izvēlētie pirmreizinātāji parādīsies ievades laukā. "
+"Neaizmirstiet ievadīt visus pirmreizinātājus, arī tad, ja kāds atkārtojas "
+"vairākas reizes. Lai noņemtu pēdējo ievadīto pirmreizinātāju, nospiediet "
+"pogu „Dzēst“."
 
 #: ExerciseMixedNumbers.cpp:96 TaskView.cpp:96
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter the integer part of the fraction"
-msgstr "Ievadiet veselo daļskaitļa daļu"
+msgstr "Ievadiet daļskaitļa veselo daļu"
 
 #: ExerciseMixedNumbers.cpp:110
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter the numerator of the fraction"
-msgstr "Ievadiet daļskaitļa skaitītāja daļu"
+msgstr "Ievadiet daļskaitļa skaitītāju"
 
 #: ExerciseMixedNumbers.cpp:127
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter the denominator of the fraction"
-msgstr "Ievadiet daļskaitļa saucēja daļu"
+msgstr "Ievadiet daļskaitļa saucēju"
 
 #: ExerciseMixedNumbers.cpp:165 MainQtWidget.cpp:544
 #, kde-format
@@ -456,7 +458,7 @@ msgctxt ""
 "expanding is not the same as multiplying. For example, expanding a ratio by "
 "2 basically means multiplying the ratio with 2/2 and not with 2/1!"
 msgid "Expand"
-msgstr "Izvērst"
+msgstr "Paplašināt"
 
 #: FractionRingWidget.cpp:133 MainQtWidget.cpp:511
 #, kde-format
@@ -513,8 +515,8 @@ msgid ""
 "all parts be the same size. Try expanding the first fraction by %2 and the "
 "second fraction by %3."
 msgstr ""
-"Jūs tikko reizinājāt pirmo daļskaitli ar %1. Mūsu uzdevums ir pārveidot "
-"riņķa daļas tā, lai tās būtu vienāda izmēra. Pamēģiniet reizināt pirmo "
+"Jūs tikko paplašinājāt pirmo daļskaitli ar %1. Mūsu galvenais mērķis ir "
+"panākt, lai visas daļas būtu vienāda izmēra. Pamēģiniet paplašināt pirmo "
 "daļskaitli ar %2 un otro daļskaitli ar %3."
 
 #: FractionRingWidget.cpp:388
@@ -524,9 +526,9 @@ msgid ""
 "all parts be the same size. Try expanding the first fraction by %2 and the "
 "second fraction by %3."
 msgstr ""
-"Jūs tikko reizinājāt otro daļskaitli ar %1. Mūsu uzdevums ir pārveidot riņķa "
-"daļas tā, lai tās būtu vienāda izmēra. Pamēģiniet reizināt pirmo daļskaitli "
-"ar %2, bet otro daļskaitli ar %3."
+"Jūs tikko paplašinājāt otro daļskaitli ar %1. Mūsu galvenais mērķis ir "
+"panākt, lai visas daļas būtu vienāda izmēra. Pamēģiniet paplašināt pirmo "
+"daļskaitli ar %2 un otro daļskaitli ar %3."
 
 #: FractionRingWidget.cpp:426
 #, kde-format
@@ -561,7 +563,7 @@ msgstr ""
 "\n"
 "Iekšējais riņķis attēlo labo daļskaitli. %2\n"
 "\n"
-"Skaitļa rūtis „Reizināt“ reizina katru daļskaitli. Pamēģiniet izmainīt "
+"Skaitļa rūtis „Paplašināt“ paplašina katru daļskaitli. Pamēģiniet izmainīt "
 "vienas no skaitļa rūtīm vērtību!"
 
 #: KBruch.cpp:36
@@ -577,7 +579,7 @@ msgstr "Mācieties rēķināt ar daļskaitļiem"
 #: KBruch.cpp:40
 #, kde-format
 msgid "© 2002-2011, Sebastian Stein"
-msgstr "(c) 2002—2011, Sebastian Stein"
+msgstr "© 2002–2011, Sebastian Stein"
 
 #: KBruch.cpp:41
 #, kde-format
@@ -707,13 +709,13 @@ msgstr "Iestatīt daļu skaitu uzdevuma ģenerēšanai."
 #: kbruch.kcfg:49
 #, kde-format
 msgid "Max. main denominator"
-msgstr "Maks. galvenais saucējs"
+msgstr "Maks. kopsaucējs"
 
 #. i18n: ectx: whatsthis, entry, group (Task)
 #: kbruch.kcfg:50
 #, kde-format
 msgid "Set the maximum value of the main denominator."
-msgstr "Iestatīt maksimālo galvenā saucēja vērtību."
+msgstr "Iestatīt kopsaucēja maksimālo vērtību."
 
 #. i18n: ectx: label, entry, group (Task)
 #: kbruch.kcfg:54
@@ -812,7 +814,7 @@ msgstr "Uzdevumu skatā izmantotais fonts"
 #: kbruch.kcfg:115
 #, kde-format
 msgid "Enable showing the result also as a mixed number"
-msgstr "Ieslēgt rezultāta parādīšanu arī kā jaukto daļu"
+msgstr "Ieslēgt rezultāta parādīšanu arī kā jauktu skaitli"
 
 #. i18n: ectx: whatsthis, entry, group (TaskViewer)
 #: kbruch.kcfg:116
@@ -820,7 +822,7 @@ msgstr "Ieslēgt rezultāta parādīšanu arī kā jaukto daļu"
 msgid ""
 "Enables/disables showing the result also in the special mixed-number "
 "notation."
-msgstr "Ieslēdz/izslēdz rezultāta parādīšanu arī kā jaukto daļu."
+msgstr "Ieslēdz/izslēdz rezultāta parādīšanu arī kā jauktu skaitli."
 
 #: MainQtWidget.cpp:106
 #, kde-format
@@ -877,7 +879,7 @@ msgid ""
 "Set if the fractions will appear as mixed numbers or not in the question "
 "expression (mixed number example: 1 4/5 = 9/5 )."
 msgstr ""
-"Norādiet, vai daļskaitļus jautājumā rakstīti kā jauktus skaitļus (jaukta "
+"Norādiet, vai daļskaitļus jautājumā rakstīt kā jauktus skaitļus (jaukta "
 "skaitļa piemērs: 1 4/5 = 9/5)."
 
 #: MainQtWidget.cpp:180
@@ -948,7 +950,7 @@ msgstr "Atzīmējiet, lai drīkstētu lietot tikai saīsināto formu."
 #: MainQtWidget.cpp:265
 #, kde-format
 msgid "Number of terms:"
-msgstr "Darbību skaits:"
+msgstr "Locekļu skaits:"
 
 #: MainQtWidget.cpp:266 MainQtWidget.cpp:276
 #, kde-format
@@ -957,8 +959,8 @@ msgid ""
 "The number of \n"
 "terms you want"
 msgstr ""
-"Vēlamais darbību \n"
-"skaits izteiksmē"
+"Vēlamais izteiksmes \n"
+"locekļu skaits"
 
 #: MainQtWidget.cpp:277
 #, kde-format
@@ -966,7 +968,7 @@ msgid ""
 "Choose the number of terms (2, 3, 4 or 5) you \n"
 "want for calculating fractions."
 msgstr ""
-"Izvēlieties darbību skaitu (2, 3, 4 vai 5) \n"
+"Izvēlieties locekļu skaitu (2, 3, 4 vai 5) \n"
 "rēķināšanai ar daļskaitļiem."
 
 #: MainQtWidget.cpp:280
@@ -978,20 +980,20 @@ msgstr "Maksimālā saucēja vērtība:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The maximum number you can have as main denominator"
-msgstr "Lielākais skaitlis, ko var izmantot kā galveno saucēju"
+msgstr "Lielākais skaitlis, kas var būt kopsaucējs"
 
 #: MainQtWidget.cpp:291
 #, kde-format
 msgid ""
 "Choose the number which will be the maximum for the main denominator: 10, "
 "20, 30, 40 or 50."
-msgstr "Izvēlieties galvenā saucēja maksimālo vērtību: 10, 20, 30, 40 vai 50."
+msgstr "Izvēlieties kopsaucēja maksimālo vērtību: 10, 20, 30, 40 vai 50."
 
 #: MainQtWidget.cpp:513
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset statistics and set a new task."
-msgstr "Atstatīt statistikas datus un sākt jaunu uzdevumu."
+msgstr "Atiestatīt statistikas datus un sākt jaunu uzdevumu."
 
 #: MainQtWidget.cpp:518
 #, kde-format
@@ -1019,7 +1021,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "In this exercise you have to solve a given question with fractions."
-msgstr "Šajā uzdevumā jums jāatrisina dotā problēma ar daļām."
+msgstr "Šajā uzdevumā jums jāatrisina dotais uzdevums ar daļskaitļiem."
 
 #: MainQtWidget.cpp:531
 #, kde-format
@@ -1063,7 +1065,7 @@ msgid ""
 msgstr ""
 "\n"
 "\n"
-"Pārv. pirmreizinātājos"
+"Sadal. pirmreizinātājos"
 
 #: MainQtWidget.cpp:555
 #, kde-format
@@ -1172,7 +1174,7 @@ msgstr "Nepareizi!"
 #: StatisticsView.cpp:59
 #, kde-format
 msgid "This is the current total number of solved tasks."
-msgstr "Šis ir patreizējais atrisināto uzdevumu skaits."
+msgstr "Šis ir pašreizējais atrisināto uzdevumu skaits."
 
 #: StatisticsView.cpp:65
 #, kde-format
@@ -1195,7 +1197,7 @@ msgstr "Nepareizi:"
 #, kde-format
 msgctxt "@info:status the number of skipped answers"
 msgid "Skipped:"
-msgstr "Izlaists:"
+msgstr "Izlaisti:"
 
 #: StatisticsView.cpp:94
 #, kde-format
@@ -1232,7 +1234,7 @@ msgstr ""
 #: StatisticsView.cpp:121
 #, kde-format
 msgid "&Reset"
-msgstr "A&tstatīt"
+msgstr "A&tiestatīt"
 
 #: StatisticsView.cpp:122
 #, kde-format
